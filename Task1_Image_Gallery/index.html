@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><h1>My Image Gallery</h1><p>Explore moments in pictures</p></header>
+  <main>
+    <nav class="filters" aria-label="Gallery categories">
+      <button class="filter active" data-category="all">All</button>
+      <button class="filter" data-category="nature">Nature</button>
+      <button class="filter" data-category="city">City</button>
+      <button class="filter" data-category="travel">Travel</button>
+    </nav>
+    <section class="gallery" id="gallery">
+      <img data-category="nature" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=700" alt="Mountain lake">
+      <img data-category="city" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=700" alt="City skyline">
+      <img data-category="travel" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Road through nature">
+      <img data-category="nature" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=700" alt="Forest">
+      <img data-category="city" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=700" alt="Modern architecture">
+      <img data-category="travel" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700" alt="Snowy mountains">
+      <img data-category="nature" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=700" alt="Lake and mountains">
+      <img data-category="travel" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=700" alt="Lake travel view">
+      <img data-category="city" src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=700" alt="City buildings">
+    </section>
+  </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <button class="prev" id="prev" aria-label="Previous image">‹</button>
+    <img id="largeImage" alt="Selected gallery image">
+    <button class="next" id="next" aria-label="Next image">›</button>
+    <p id="counter"></p>
+  </div>
+</body>
+</html>
